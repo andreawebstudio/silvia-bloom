@@ -52,7 +52,7 @@
    TYPE   Cormorant Garamond (titoli, corsivi) + Lato (testo, menu, form)
    LAYOUT colonna editoriale centrata; griglie 3, 2×2 e timeline a 4 nodi */
 :root{
-  --white:#FFFFFF;--cream:#FEF6EE;--rose:#EDC6BD;--accent:#C29389;--accent-d:#B07F75;--ink-on-accent:#3B312C;
+  --white:#FFFFFF;--cream:#FEF6EE;--rose:#EDC6BD;--accent:#C29389;--accent-d:#B07F75;--ink-on-accent:#3B312C;--cta:#9B9E81;--cta-d:#878974;--ink-on-cta:#2B2622;
   --ivory:#FFFBEF;--linen:#DED0BF;--cocoa:#50443D;
   --serif:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;
   --sans:"Lato","Helvetica Neue",Arial,sans-serif;
@@ -90,9 +90,9 @@ h2 em{font-style:italic;font-weight:400;color:var(--accent-d)}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* bottoni */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 30px;border-radius:12px;border:1px solid var(--accent);background:var(--accent);color:var(--ink-on-accent);font:700 .95rem/1.2 var(--sans);letter-spacing:.03em;text-decoration:none;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s}
-.btn:hover{background:var(--accent-d);border-color:var(--accent-d);transform:translateY(-1px)}
-.btn.ghost{background:rgba(255,255,255,.75);color:var(--cocoa);border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 30px;border-radius:12px;border:1px solid var(--cta);background:var(--cta);color:var(--ink-on-cta);font:700 .95rem/1.2 var(--sans);letter-spacing:.03em;text-decoration:none;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s}
+.btn:hover{background:var(--cta-d);border-color:var(--cta-d);transform:translateY(-1px)}
+.btn.ghost{background:rgba(255,255,255,.75);color:var(--cocoa);border-color:var(--cta)}
 .btn.ghost:hover{background:var(--white)}
 .center{text-align:center;margin-top:clamp(36px,5vw,56px)}
 
@@ -146,6 +146,7 @@ h2 em{font-style:italic;font-weight:400;color:var(--accent-d)}
 .about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);grid-template-areas:"head head" "photo txt";column-gap:clamp(36px,6vw,88px);align-items:center}
 .about .head{grid-area:head}
 .portrait{grid-area:photo;position:relative;justify-self:center;width:min(100%,260px);aspect-ratio:1}
+@media(min-width:960px){.portrait{align-self:start;margin-top:14px}}
 .portrait::before{content:"";position:absolute;inset:-14px;border:1px solid var(--rose);border-radius:50%}
 .portrait img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:var(--shadow)}
 .about .txt{grid-area:txt}
@@ -196,8 +197,8 @@ blockquote{margin:0;font-family:var(--serif);font-style:italic;font-weight:400;l
 .sbody{padding:clamp(24px,2.8vw,34px);flex:1;display:flex;flex-direction:column}
 .sbody h3{margin-bottom:12px}
 .sbody p{margin:0 0 22px}
-.more{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 22px;border-radius:12px;border:1px solid var(--accent);background:var(--white);color:var(--cocoa);font:700 .9rem/1 var(--sans);letter-spacing:.03em;cursor:pointer;transition:background .3s}
-.more:hover{background:var(--rose)}
+.more{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 22px;border-radius:12px;border:1px solid var(--cta);background:var(--white);color:var(--cocoa);font:700 .9rem/1 var(--sans);letter-spacing:.03em;cursor:pointer;transition:background .3s}
+.more:hover{background:rgba(155,158,129,.18)}
 .more svg{width:14px;height:14px}
 .panel{position:absolute;inset:0;background:var(--white);padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .4s,transform .4s,visibility 0s .4s;overflow-y:auto}
 .scard.open .panel{opacity:1;visibility:visible;transform:none;transition:opacity .4s,transform .4s}
