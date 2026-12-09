@@ -101,7 +101,10 @@ h2 em{font-style:italic;font-weight:400;color:var(--accent-d)}
 .hdr.on{border-color:var(--linen);box-shadow:0 6px 24px -18px rgba(80,68,61,.35)}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:88px;transition:height .3s;padding-inline:clamp(20px,2.6vw,48px)}
 .hdr.on .wrap{height:72px}
-.brand{display:flex;align-items:center;flex:none;text-decoration:none}
+.brand{display:flex;align-items:center;gap:12px;flex:none;text-decoration:none;color:var(--cocoa)}
+.bname{display:flex;flex-direction:column}
+.bname b{font:500 1.4rem/1.05 var(--serif);letter-spacing:-.005em}
+.bname span{font:400 .78rem/1.3 var(--sans);letter-spacing:.04em;margin-top:3px;white-space:nowrap}
 .brand img{width:68px;height:68px;transition:width .3s,height .3s}
 .hdr.on .brand img{width:56px;height:56px}
 .nav{display:flex;align-items:center;gap:clamp(14px,1.6vw,28px)}
@@ -363,6 +366,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-d
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Silvia Bloom, torna all'inizio">
       <img src="assets/logo-silvia-bloom-200.png" width="68" height="68" alt="Logo Silvia Bloom">
+      <span class="bname"><b>Silvia Bloom</b><span>Silvia Sogos · Doula</span></span>
     </a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu"><span></span></button>
     <nav class="nav" id="nav" aria-label="Navigazione principale">
